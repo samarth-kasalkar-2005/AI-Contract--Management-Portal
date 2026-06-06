@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div>
+            <h2>AI Portal</h2>
+
+            <ul>
+                <li>📊 Dashboard</li>
+                <li>📄 Contracts</li>
+                <li>📈 Analytics</li>
+                <li>⚙ Settings</li>
+            </ul>
+        </div>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </aside>
+
+    <main class="main-content">
+
+        <div class="top-bar">
+            <h3 id="welcomeUser"></h3>
+            <h1>Dashboard Overview</h1>
+
+            <button id="darkModeBtn">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Contracts</h3>
+                <p id="totalContracts">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active</h3>
+                <p>18</p>
+            </div>
+
+            <div class="card">
+                <h3>Expiring Soon</h3>
+                <p>5</p>
+            </div>
+
+            <div class="card">
+                <h3>High Risk</h3>
+                <p>2</p>
+            </div>
+
+        </div>
+
+        <div class="contract-section">
+
+            <h2>Add New Contract</h2>
+
+            <div class="contract-form">
+
+                <input
+                type="text"
+                id="contractName"
+                placeholder="Contract Name">
+
+                <select id="contractCategory">
+
+                <option>Legal</option>
+
+                <option>Finance</option>
+
+                <option>HR</option>
+
+                <option>Sales</option>
+
+                </select>
+
+                <input
+                    type="date"
+                    id="contractDate"
+                >
+
+                <button id="addContractBtn">
+                    Add Contract
+                </button>
+
+            </div>
+
+            <input
+                type="text"
+                id="searchContract"
+                placeholder="Search Contract..."
+            >
+
+            <div id="contractList">
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
